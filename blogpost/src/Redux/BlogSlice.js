@@ -22,23 +22,19 @@ export const Singleblogdetails = createAsyncThunk(
     "user/blogdetail",
     async (id, thunkAPI) => {
         try {
-            // Get blogs already stored in Redux
             const state = thunkAPI.getState();
 
             const blogs = state.blogproduct.blogproduct;
 
-            // Check if the blog already exists in Redux
             const localBlog = blogs.find(
                 (blog) => String(blog.id) === String(id)
             );
 
-            // If found, return the Redux blog
             if (localBlog) {
                 console.log("Blog found in Redux:", localBlog);
                 return localBlog;
             }
 
-            // Otherwise fetch it from DummyJSON
             const response = await axios.get(
                 `https://dummyjson.com/posts/${id}`
             );

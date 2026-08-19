@@ -172,14 +172,12 @@ https://dummyjson.com/posts/{id}
 ### Live / Deploy Link
 
 👉 Live Project:
-
-[Add your deployed project link here]
+https://github.com/vibhutikariya2006/blog-post
 
 ###  Project Explanation Video 
  
 👉 Explanation Video: 
-  
- 
+ https://drive.google.com/file/d/1Ue9KBSKBGazBr9jwDCLIR7Z1YXmWj96U/view?usp=sharing
  ---
  ## 🔹 Screenshots
 👉 **Slider Screen Recording:**
